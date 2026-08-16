@@ -35,7 +35,7 @@ const result = await agent.invoke({
     },
   ],
 });
-
+//printing the resulr
 console.log(
   result.messages[result.messages.length - 1].content
 );
